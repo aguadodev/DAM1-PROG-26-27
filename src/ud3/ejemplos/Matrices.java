@@ -48,10 +48,11 @@ public class Matrices {
     }
 
     public static int[] elementosDiagonalSecundaria(int[][] t) {
-        int[] diagonalSecundaria = new int[t.length];
+        int longitudDiagonal = Math.min(t.length, t[0].length);
+        int[] diagonalSecundaria = new int[longitudDiagonal];
 
-        for (int i = 0; i < t.length; i++) 
-            diagonalSecundaria[i] = t[i][t[0].length - i - 1];
+        for (int i = 0; i < longitudDiagonal; i++) 
+            diagonalSecundaria[i] = t[i][longitudDiagonal - i - 1];
 
         return diagonalSecundaria;
     }
