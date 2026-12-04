@@ -1,5 +1,7 @@
 package ud3.ejemplos;
 
+import java.util.Arrays;
+
 public class EjemploString {
     public static void main(String[] args) {
         System.out.println('\u0000');
@@ -42,6 +44,38 @@ public class EjemploString {
 
 
         System.out.println(texto3);
+
+
+        System.out.println("Hola Mundo".regionMatches(5, "Hola", 0, 4));
+        String saludo2 = "Hola Mundo";
+        for (int i = saludo2.length() - 1; i >= 0 ; i--) {
+            System.out.print(saludo2.charAt(i));
+        }
+
+        System.out.println();
+
+
+        for (int i = 0; i < saludo2.length(); i++) {
+            if (Character.isSpaceChar(saludo2.charAt(i)))
+                System.out.println(i);
+        }
+
+        String aux = "";
+        for (int i = 0; i < saludo2.length(); i++) {
+            if (!Character.isSpaceChar(saludo2.charAt(i)))
+                aux += saludo2.charAt(i);
+        }
+        System.out.println(aux);
+
+        saludo2 = saludo2.substring(0, 4);
+        System.out.println();
+
+        System.out.println(saludo2);
+
+
+        String linea = "Pepe,Vazquez,Lopez,7,9,10";
+        String[] partes = linea.split(",");
+        System.out.println(Arrays.toString(partes));
 
         System.out.println("Fin de Programa");
     }
