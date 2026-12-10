@@ -1,0 +1,8 @@
+@startuml "Diagrama de clases"
+class Persona {
+   String nombre
+   byte edad
+   double estatura
+   final String dni = null
+}
+@enduml
