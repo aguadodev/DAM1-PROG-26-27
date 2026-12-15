@@ -3,6 +3,14 @@ class Persona {
    String nombre
    byte edad
    double estatura
-   final String dni = null
+}
+
+class Alumno {
+    String nombre
+    String apellido1
+    String apellido2
+    LocalDate fechaNacimiento
+    double notaProgramacion
+    double notaContornos
 }
 @enduml
