@@ -13,6 +13,20 @@ public class Alumno {
     double notaContornos;
     // ...
 
+
+  
+    String iniciales() {
+        String iniciales = "" + nombre.charAt(0) + apellido1.charAt(0) + apellido2.charAt(0);
+        return iniciales.toUpperCase();
+    }
+
+    public String nombreCompleto() {
+        String nomCompleto = apellido1 + " " + apellido2 + ", " + nombre;
+        return nomCompleto;
+    }
+
+
+
     /**
      * Construye y devuelve un objeto alumno cuyos datos se leen de consola
      * 
@@ -56,6 +70,9 @@ public class Alumno {
         Alumno alumno = leerAlumno(sc);
 
         alumno.mostrar();
+        System.out.println();
+
+        System.out.println(alumno.iniciales());
     }
 
 }
